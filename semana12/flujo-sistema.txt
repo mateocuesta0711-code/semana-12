@@ -1,0 +1,9 @@
+1:Un ciudadano crea una causa desde la plataforma.
+
+2:La causa queda registrada en la base de datos con la información básica.
+
+3:Otros ciudadanos pueden apoyar la causa con un clic, dejando constancia de su respaldo.
+
+4:El sistema cuenta automáticamente los apoyos y actualiza el total en tiempo real.
+
+5:Una vez alcanzado un número significativo, el sistema genera un documento PDF con la petición y los respaldos, listo para ser presentado a las autoridades o la comunidad.

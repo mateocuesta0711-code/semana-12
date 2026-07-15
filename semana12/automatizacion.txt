@@ -1,0 +1,3 @@
+Evento:nueva incidencia registrada en la plataforma.
+Mensaje:Se ha creado una nueva incidencia en la comunidad. Por favor revisa el caso.
+Información que no debe enviarse:cédulas, teléfonos, direcciones, correos electrónicos, comentarios sensibles o cualquier dato personal.
